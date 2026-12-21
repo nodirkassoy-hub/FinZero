@@ -1,0 +1,8 @@
+node_modules/
+dist/
+server/homefin.sqlite
+server/homefin.sqlite-shm
+server/homefin.sqlite-wal
+server/uploads/
+.env
+.DS_Store
