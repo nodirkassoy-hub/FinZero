@@ -48,7 +48,14 @@ export function AuthPage() {
           <div className="mb-6 grid grid-cols-2 gap-1 rounded-xl bg-slate-100 p-1 dark:bg-slate-900/80">
             <button
               type="button"
-              onClick={() => { setMode('login'); setError(''); }}
+              onClick={() => {
+                setMode('login');
+                setError('');
+                if (!email) {
+                  setEmail('sardor@homefin.uz');
+                  setPassword('homefin123');
+                }
+              }}
               className={`rounded-lg py-2 text-sm font-semibold transition-all ${
                 mode === 'login' ? 'bg-white dark:bg-slate-800 text-slate-900 dark:text-white shadow-sm' : 'text-slate-500'
               }`}
@@ -57,7 +64,14 @@ export function AuthPage() {
             </button>
             <button
               type="button"
-              onClick={() => { setMode('register'); setError(''); }}
+              onClick={() => {
+                setMode('register');
+                setError('');
+                if (email === 'sardor@homefin.uz') {
+                  setEmail('');
+                  setPassword('');
+                }
+              }}
               className={`rounded-lg py-2 text-sm font-semibold transition-all ${
                 mode === 'register' ? 'bg-white dark:bg-slate-800 text-slate-900 dark:text-white shadow-sm' : 'text-slate-500'
               }`}
